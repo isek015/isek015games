@@ -93,8 +93,7 @@
         'sources/suisei0.webp',
         'sources/suisei1.webp',
         'sources/suisei2.webp',
-        'sources/suisei3.webp',
-        'sources/suisei4.webp'
+        'sources/suisei3.webp'
     ];
     var suiseiImage = document.getElementById('suiseiImage');
 
