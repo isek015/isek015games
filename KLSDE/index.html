@@ -4,9 +4,10 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kacperniszon Love Story Official Site</title>
+    <title>Kacperniszon Love Story: Deluxe Edition – oficjalna strona gry</title>
+    <meta name="description" content="Kacperniszon Love Story: Deluxe Edition – oficjalna strona gry studia Isek015 Games. Opis, galeria, wymagania systemowe i lista zmian.">
     <link rel="icon" type="image/png" href="sources/favicon.png">
-   
+
     <!-- Open Graph -->
     <meta property="og:title" content="Kacperniszon Love Story" />
     <meta property="og:description" content="Oficjalna strona gry!" />
@@ -15,175 +16,179 @@
     <meta property="og:type" content="website" />
     <meta property="og:author" content="isek015" />
     <meta property="og:icon" content="https://i.ibb.co/LS8z8qH/aaaaaaaa.webp" />
-   
-    <meta name="theme-color" content="#43B581">
-   
+
+    <meta name="theme-color" content="#050b1a">
+
+    <link rel="stylesheet" href="../content/style.css">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="../content/script.js" defer></script>
     <script src="script.js" defer></script>
-
-    <style>
-        /* Przycisk powrotu - fixed do ekranu */
-        .back-button-container {
-            position: fixed;
-            bottom: 100px;           /* 100px odstępu od dołu ekranu */
-            left: 30px;
-            z-index: 1000;
-        }
-
-        .back-btn {
-            display: block;
-            transition: transform 0.3s ease;
-        }
-
-        .back-btn:hover {
-            transform: scale(1.08);
-        }
-
-        /* Rozmiar zależny od pliku .webp (zachowuje proporcje) */
-        .back-btn img {
-            width: auto;           /* szerokość zależna od obrazu */
-            max-width: 90px;       /* maksymalna szerokość - możesz zmienić */
-            height: auto;          /* wysokość proporcjonalna */
-            filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
-        }
-
-        /* Na mniejszych ekranach */
-        @media (max-width: 768px) {
-            .back-button-container {
-                bottom: 80px;
-                left: 20px;
-            }
-            .back-btn img {
-                max-width: 70px;
-            }
-        }
-    </style>
 </head>
-<body>
-    <!-- Image Banner -->
-    <div class="banner">
-        <img src="sources/banner1.webp" alt="Baner Kacperniszon Love Story">
-    </div>
+<body class="game-page">
+    <a class="skip-link" href="#main">Przejdź do treści</a>
 
-    <!-- Content Section -->
-    <div class="content">
-        <!-- Left Section -->
-        <div class="left-section">
-            <!-- Gallery -->
-            <div class="gallery">
-                <div class="main-image">
-                    <img id="mainImage" src="sources/gallery/img1.webp" alt="Główny obraz galerii">
+    <header class="site-header">
+        <nav class="nav" aria-label="Główna nawigacja">
+            <a class="brand" href="../index.html" aria-label="Isek015 Games – strona główna"><img src="../content/images/logo.webp" alt="Isek015 Games" width="280" height="137"></a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">
+                <span class="sr-only">Otwórz menu</span><span class="bars" aria-hidden="true"></span>
+            </button>
+            <ul class="nav-links" id="menu">
+                <li><a href="../index.html#start">Strona główna</a></li>
+                <li><a href="../index.html#gry">Nasze gry</a></li>
+                <li><a href="../index.html#studio">O studiu</a></li>
+                <li><a href="../index.html#tworca">Twórca</a></li>
+                <li><a href="../index.html#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" class="game-main">
+        <div class="container">
+            <div class="game-top">
+                <a href="../index.html" class="back-link">
+                    <img class="back-idle" src="sources/back.webp" alt="Powrót do strony głównej" width="273" height="53">
+                    <img class="back-hover" src="sources/backh.webp" alt="" aria-hidden="true" width="273" height="53">
+                </a>
+            </div>
+
+            <!-- Baner -->
+            <div class="banner">
+                <img src="sources/banner1.webp" alt="Baner Kacperniszon Love Story" width="1320" height="300" fetchpriority="high">
+            </div>
+
+            <!-- Treść -->
+            <div class="content">
+                <!-- Lewa kolumna -->
+                <div class="left-section">
+                    <!-- Galeria -->
+                    <div class="gallery">
+                        <div class="main-image">
+                            <img id="mainImage" src="sources/gallery/img1.webp" alt="Główny obraz galerii" width="1280" height="720">
+                        </div>
+                        <div class="thumbnails">
+                            <button type="button" class="thumb is-active" data-src="sources/gallery/img1.webp" aria-label="Pokaż obraz 1"><img src="sources/gallery/img1.webp" alt="Miniatura 1" width="1280" height="720" loading="lazy" decoding="async"></button>
+                            <button type="button" class="thumb" data-src="sources/gallery/img2.webp" aria-label="Pokaż obraz 2"><img src="sources/gallery/img2.webp" alt="Miniatura 2" width="1280" height="720" loading="lazy" decoding="async"></button>
+                            <button type="button" class="thumb" data-src="sources/gallery/img3.webp" aria-label="Pokaż obraz 3"><img src="sources/gallery/img3.webp" alt="Miniatura 3" width="1280" height="720" loading="lazy" decoding="async"></button>
+                            <button type="button" class="thumb" data-src="sources/gallery/img4.webp" aria-label="Pokaż obraz 4"><img src="sources/gallery/img4.webp" alt="Miniatura 4" width="1280" height="720" loading="lazy" decoding="async"></button>
+                            <button type="button" class="thumb" data-src="sources/gallery/img5.webp" aria-label="Pokaż obraz 5"><img src="sources/gallery/img5.webp" alt="Miniatura 5" width="1280" height="720" loading="lazy" decoding="async"></button>
+                        </div>
+                    </div>
+
+                    <!-- Opis -->
+                    <div class="text-box">
+                        <h1>Kacperniszon Love Story: Deluxe Edition</h1>
+                        <p>W grze <strong>Kacperniszon: Love Story</strong> wcielasz się w Kacpra, zwykłego chłopaka, który wiedzie nudne życie, dopóki podczas zakupów w Lidlu nie spotka Suisei...</p>
+                        <p>Suisei – znana japońska Vtuberka – przez niezdarność rozlewa mu mleko, co staje się początkiem wyjątkowej historii miłosnej.</p>
+                        <p>Podczas gry podejmujesz kluczowe decyzje, które wpływają na rozwój relacji. Czy uda Wam się pokonać wszystkie przeszkody?</p>
+
+                        <h2>Co nowego w wersji Deluxe?</h2>
+                        <ul>
+                            <li>200+ nowych sprite'ów Suisei i innych postaci</li>
+                            <li>Nowy ending + dodatkowe rozgałęzienia</li>
+                            <li>Poprawione animacje i nowe cutscenki</li>
+                            <li>Naprawiono mnóstwo błędów</li>
+                            <li>Wiele nowych postaci</li>
+                        </ul>
+                        <div class="download-actions">
+                            <a href="https://drive.google.com/file/d/1jUsJDMGS9bHH2vps9zhaXMbUL2I3O4ji/view" class="btn btn-primary download-btn" target="_blank" rel="noopener noreferrer">Pobierz teraz! (PC)</a>
+                            <a href="https://drive.google.com/file/d/10I3EsishrnsbGgldRGOxj2i4zN7jacL9/view" class="btn btn-ghost download-btn1" target="_blank" rel="noopener noreferrer">Pobierz teraz! (.APK)</a>
+                        </div>
+                    </div>
+
+                    <!-- Wymagania systemowe -->
+                    <div class="requirements-container">
+                        <div class="table-wrap">
+                            <table class="requirements-table">
+                                <tr>
+                                    <th scope="col">Minimalne Wymagania</th>
+                                    <th scope="col">Zalecane Wymagania</th>
+                                </tr>
+                                <tr>
+                                    <td>Procesor: Ziemniak core i2 400MHz</td>
+                                    <td>Procesor: Coś lepszego od E8400</td>
+                                </tr>
+                                <tr>
+                                    <td>Pamięć RAM: 1KB</td>
+                                    <td>Pamięć RAM: 128TB</td>
+                                </tr>
+                                <tr>
+                                    <td>Karta Graficzna: NVIDIA GeForce GTX 1</td>
+                                    <td>Karta Graficzna: NVIDIA GeForce GTX 4090TI Super 16GB</td>
+                                </tr>
+                                <tr>
+                                    <td>Dysk: 1KB wolnego miejsca</td>
+                                    <td>Dysk: 500GB wolnego miejsca</td>
+                                </tr>
+                                <tr>
+                                    <td>System: Windows 6/8/13 64-bit</td>
+                                    <td>System: Windows 13 64-bit</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <img class="specs-image" src="sources/specs.webp" alt="Wymagania systemowe" width="650" height="800" loading="lazy" decoding="async">
+                    </div>
                 </div>
-                <div class="thumbnails">
-                    <img src="sources/gallery/img1.webp" alt="Thumbnail 1" onclick="changeImage('sources/gallery/img1.webp')">
-                    <img src="sources/gallery/img2.webp" alt="Thumbnail 2" onclick="changeImage('sources/gallery/img2.webp')">
-                    <img src="sources/gallery/img3.webp" alt="Thumbnail 3" onclick="changeImage('sources/gallery/img3.webp')">
-                    <img src="sources/gallery/img4.webp" alt="Thumbnail 4" onclick="changeImage('sources/gallery/img4.webp')">
-                    <img src="sources/gallery/img5.webp" alt="Thumbnail 5" onclick="changeImage('sources/gallery/img5.webp')">
+
+                <!-- Prawa kolumna -->
+                <div class="right-section">
+                    <img id="suiseiImage" src="sources/suisei0.webp" alt="Suisei" width="848" height="1922">
                 </div>
             </div>
 
-            <!-- Text Box -->
-            <div class="text-box">
-                <h2>Kacperniszon Love Story: Deluxe Edition</h2>
-                <p>W grze <strong>Kacperniszon: Love Story</strong> wcielasz się w Kacpra, zwykłego chłopaka, który wiedzie nudne życie, dopóki podczas zakupów w Lidlu nie spotka Suisei...</p>
-                <p>Suisei – znana japońska Vtuberka – przez niezdarność rozlewa mu mleko, co staje się początkiem wyjątkowej historii miłosnej.</p>
-                <p>Podczas gry podejmujesz kluczowe decyzje, które wpływają na rozwój relacji. Czy uda Wam się pokonać wszystkie przeszkody?</p>
-               
-                <h2>Co nowego w wersji Deluxe?</h2>
-                <ul>
-                    <li>200+ nowych sprite'ów Suisei i innych postaci</li>
-                    <li>Nowy ending + dodatkowe rozgałęzienia</li>
-                    <li>Poprawione animacje i nowe cutscenki</li>
-                    <li>Naprawiono mnóstwo błędów</li>
-                    <li>Wiele nowych postaci</li>
+            <!-- Lista zmian -->
+            <section class="changelog-container reveal" aria-labelledby="changelog-title">
+                <h2 id="changelog-title">Lista zmian</h2>
+                <p class="changelog-desc">Historia aktualizacji gry Kacperniszon Love Story: Deluxe Edition.</p>
+
+                <div class="changelog-entry">
+                    <div class="version">v2.5 – NASTĘPNA AKTUALIZACJA</div>
+                    <div class="date">xx.xx.2026</div>
+                    <ul>
+                        <li>Dodanie angielskiego języka</li>
+                        <li>Zmiana niektórych scen</li>
+                    </ul>
+                </div>
+
+                <div class="changelog-entry">
+                    <div class="version">v2.0 Deluxe Edition</div>
+                    <div class="date">09.11.2024</div>
+                    <ul>
+                        <li>Rework sprite'ów Suisei</li>
+                        <li>Nowe cutscenki i animacje</li>
+                        <li>Nowe ścieżki fabularne i ending</li>
+                        <li>Naprawiono wiele błędów</li>
+                    </ul>
+                </div>
+
+                <div class="changelog-entry">
+                    <div class="version">v1.0</div>
+                    <div class="date">14.02.2024</div>
+                    <ul>
+                        <li>Wyjście gry</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer id="footer" class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <a class="footer-brand" href="../index.html" aria-label="Isek015 Games – strona główna"><img src="../content/images/logo.webp" alt="Isek015 Games" width="280" height="137" loading="lazy" decoding="async"></a>
+                <ul class="footer-links">
+                    <li><a href="../index.html#start">Strona główna</a></li>
+                    <li><a href="../index.html#gry">Nasze gry</a></li>
+                    <li><a href="../index.html#studio">O studiu</a></li>
+                    <li><a href="../index.html#tworca">Twórca</a></li>
+                    <li><a href="../index.html#kontakt">Kontakt</a></li>
                 </ul>
-                <a href="https://drive.google.com/file/d/1jUsJDMGS9bHH2vps9zhaXMbUL2I3O4ji/view" class="download-btn" target="_blank">Pobierz teraz! (PC)</a>
-                <a href="https://drive.google.com/file/d/10I3EsishrnsbGgldRGOxj2i4zN7jacL9/view" class="download-btn1" target="_blank">Pobierz teraz! (.APK)</a>
             </div>
-
-            <!-- System Requirements -->
-            <div class="requirements-container">
-                <table class="requirements-table">
-                    <tr>
-                        <th>Minimalne Wymagania</th>
-                        <th>Zalecane Wymagania</th>
-                    </tr>
-                    <tr>
-                        <td>Procesor: Ziemniak core i2 400MHz</td>
-                        <td>Procesor: Coś lepszego od E8400</td>
-                    </tr>
-                    <tr>
-                        <td>Pamięć RAM: 1KB</td>
-                        <td>Pamięć RAM: 128TB</td>
-                    </tr>
-                    <tr>
-                        <td>Karta Graficzna: NVIDIA GeForce GTX 1</td>
-                        <td>Karta Graficzna: NVIDIA GeForce GTX 4090TI Super 16GB</td>
-                    </tr>
-                    <tr>
-                        <td>Dysk: 1KB wolnego miejsca</td>
-                        <td>Dysk: 500GB wolnego miejsca</td>
-                    </tr>
-                    <tr>
-                        <td>System: Windows 6/8/13 64-bit</td>
-                        <td>System: Windows 13 64-bit</td>
-                    </tr>
-                </table>
-                <img class="specs-image" src="sources/specs.webp" alt="Wymagania systemowe">
+            <div class="footer-legal">
+                <p class="copyright">&copy; 2026 Isek015 Games. Wszelkie prawa zastrzeżone.</p>
             </div>
         </div>
-
-        <!-- Right Section -->
-        <div class="right-section">
-            <img id="suiseiImage" src="sources/suisei0.webp" alt="Suisei">
-        </div>
-    </div>
-
-    <!-- Fixed Back Button -->
-    <div class="back-button-container">
-        <a href="../index.html" class="back-btn">
-            <img src="sources/back.webp" alt="Powrót do strony głównej">
-        </a>
-    </div>
-
-    <!-- Footer -->
-    <footer id="footer">
-        <p class="copyright">&copy; 2026 Isek015 Games. Wszelkie prawa zastrzeżone.</p>
     </footer>
-
-    <!-- Changelog -->
-    <div class="changelog-container">
-        <h2>📜 Changelog</h2>
-        <p class="changelog-desc">Historia aktualizacji gry Kacperniszon Love Story: Deluxe Edition.</p>
-       
-        <div class="changelog-entry">
-            <div class="version">v2.5 – NASTĘPNA AKTUALIZACJA</div>
-            <div class="date">xx.xx.2026</div>
-            <ul>
-                <li>Dodanie angielskiego języka</li>
-                <li>Zmiana niektórych scen</li>
-            </ul>
-        </div>
-       
-        <div class="changelog-entry">
-            <div class="version">v2.0 Deluxe Edition</div>
-            <div class="date">09.11.2024</div>
-            <ul>
-                <li>Rework sprite'ów Suisei</li>
-                <li>Nowe cutscenki i animacje</li>
-                <li>Nowe ścieżki fabularne i ending</li>
-                <li>Naprawiono wiele błędów</li>
-            </ul>
-        </div>
-       
-        <div class="changelog-entry">
-            <div class="version">v1.0</div>
-            <div class="date">14.02.2024</div>
-            <ul>
-                <li>Wyjście gry</li>
-            </ul>
-        </div>
-    </div>
 </body>
 </html>
