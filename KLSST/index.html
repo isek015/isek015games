@@ -1,116 +1,168 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pl">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kacperniszon Love Story Official Site</title>
+    <title>Kacperniszon Love Story: Summer Trouble – oficjalna strona gry</title>
+    <meta name="description" content="Kacperniszon Love Story: Summer Trouble – oficjalna strona gry studia Isek015 Games. Opis, galeria i wymagania systemowe.">
     <link rel="icon" type="image/png" href="sources/favicon.png">
-    <meta content="Kacperniszon Love Story" property="og:title" />
-    <meta content="Oficjalna strona gry!" property="og:description" />
-    <meta content="Pobierz już dziś!" property="og:content" />
-    <meta content="https://kacperniszonlovestory.pl/" property="og:url" />
-    <meta content="https://i.ibb.co/q5ZD6Lv/super.webp" property="og:image" />
-    <meta content="#43B581" data-react-helmet="true" name="theme-color" />
-    <meta content="isek015" property="og:author" />
-    <meta content="https://i.ibb.co/LS8z8qH/aaaaaaaa.webp" property="og:icon" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Kacperniszon Love Story" />
+    <meta property="og:description" content="Oficjalna strona gry!" />
+    <meta property="og:content" content="Pobierz już dziś!" />
+    <meta property="og:url" content="https://kacperniszonlovestory.pl/" />
+    <meta property="og:image" content="https://i.ibb.co/q5ZD6Lv/super.webp" />
+    <meta property="og:type" content="website" />
+    <meta property="og:author" content="isek015" />
+    <meta property="og:icon" content="https://i.ibb.co/LS8z8qH/aaaaaaaa.webp" />
+
+    <meta name="theme-color" content="#050b1a">
+
+    <link rel="stylesheet" href="../content/style.css">
     <link rel="stylesheet" href="style.css">
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="../content/script.js" defer></script>
     <script src="script.js" defer></script>
 </head>
-<body>
-    <div id="countdownTimer"></div>
+<body class="game-page">
+    <a class="skip-link" href="#main">Przejdź do treści</a>
 
-    <!-- Image Banner -->
-    <div class="banner">
-        <img src="sources/banner1.webp" alt="Top Banner Image">
-    </div>
+    <header class="site-header">
+        <nav class="nav" aria-label="Główna nawigacja">
+            <a class="brand" href="../index.html" aria-label="Isek015 Games – strona główna"><img src="../content/images/logo.webp" alt="Isek015 Games" width="280" height="137"></a>
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu">
+                <span class="sr-only">Otwórz menu</span><span class="bars" aria-hidden="true"></span>
+            </button>
+            <ul class="nav-links" id="menu">
+                <li><a href="../index.html#start">Strona główna</a></li>
+                <li><a href="../index.html#gry">Nasze gry</a></li>
+                <li><a href="../index.html#studio">O studiu</a></li>
+                <li><a href="../index.html#tworca">Twórca</a></li>
+                <li><a href="../index.html#kontakt">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <!-- Content Section -->
-    <div class="content">
-        <!-- Left Section: Gallery and Text -->
-        <div class="left-section">
-            <!-- Gallery Section -->
-            <div class="gallery">
-                <div class="main-image">
-                    <img id="mainImage" src="sources/gallery/img1.webp" alt="Main Gallery Image">
+    <main id="main" class="game-main">
+        <div class="container">
+            <div class="game-top">
+                <a href="../index.html" class="back-link">
+                    <img class="back-idle" src="sources/back.webp" alt="Powrót do strony głównej" width="273" height="53">
+                    <img class="back-hover" src="sources/backh.webp" alt="" aria-hidden="true" width="273" height="53">
+                </a>
+                <div id="countdownTimer"></div>
+            </div>
+
+            <!-- Baner -->
+            <div class="banner">
+                <img src="sources/banner1.webp" alt="Baner Kacperniszon Love Story: Summer Trouble" width="1320" height="300" fetchpriority="high">
+            </div>
+
+            <!-- Treść -->
+            <div class="content">
+                <!-- Lewa kolumna -->
+                <div class="left-section">
+                    <!-- Galeria -->
+                    <div class="gallery">
+                        <div class="main-image">
+                            <img id="mainImage" src="sources/gallery/img1.webp" alt="Główny obraz galerii" width="1280" height="720">
+                        </div>
+                        <div class="thumbnails">
+                            <button type="button" class="thumb is-active" data-src="sources/gallery/img1.webp" aria-label="Pokaż obraz 1"><img src="sources/gallery/img1.webp" alt="Miniatura 1" width="1280" height="720" loading="lazy" decoding="async"></button>
+                            <button type="button" class="thumb" data-src="sources/gallery/img2.webp" aria-label="Pokaż obraz 2"><img src="sources/gallery/img2.webp" alt="Miniatura 2" width="1280" height="720" loading="lazy" decoding="async"></button>
+                            <button type="button" class="thumb" data-src="sources/gallery/img3.webp" aria-label="Pokaż obraz 3"><img src="sources/gallery/img3.webp" alt="Miniatura 3" width="1280" height="720" loading="lazy" decoding="async"></button>
+                            <button type="button" class="thumb" data-src="sources/gallery/img4.webp" aria-label="Pokaż obraz 4"><img src="sources/gallery/img4.webp" alt="Miniatura 4" width="1280" height="720" loading="lazy" decoding="async"></button>
+                            <button type="button" class="thumb" data-src="sources/gallery/img5.webp" aria-label="Pokaż obraz 5"><img src="sources/gallery/img5.webp" alt="Miniatura 5" width="1280" height="720" loading="lazy" decoding="async"></button>
+                        </div>
+                    </div>
+
+                    <!-- Opis -->
+                    <div class="text-box">
+                        <h1>Kacperniszon Love Story: Summer Trouble</h1>
+                        <p>Wciel się ponownie w postać Kacpra w kolejnej odsłonie jego szalonych przygód u boku Suisei!</p>
+
+                        <p>Kacperniszon wyrusza na wymarzone wakacje do Japonii razem ze swoją dziewczyną – Suisei.</p>
+
+                        <p>Tym razem nasi bohaterowie planują wycieczkę do słonecznego Atami, gdzie natkną się na starych znajomych Suisei – Arturę i Gilgamusza. Jakby tego było mało, na ich drodze stanie cała masa innych, niespodziewanych postaci. Cóż za niesamowite wakacje! Wszystko musi pójść zgodnie z planem... prawda?</p>
+
+                        <p>Kacperniszon Love Story: Summer Trouble ponownie oferuje potężną dawkę humoru, niespodziewanych zwrotów akcji i horrendalne ilości mleka Mlekovity. Czy niezapomniane wakacje Kacpra i Suisei będą pięknym wspomnieniem, czy może ich najgorszym koszmarem? Przekonaj się sam!</p>
+
+                        <h2>Co zawiera?</h2>
+                        <ul>
+                            <li>Niewiarygodnej jakości grafikę FHD.</li>
+                            <li>Ponad 40 CGI.</li>
+                            <li>Ponad 10 zakończeń.</li>
+                            <li>Rozgrywkę na prawie 10 godzin.</li>
+                            <li>Wiele nowych postaci.</li>
+                        </ul>
+
+                        <div class="download-actions">
+                            <a class="btn btn-primary download-btn" aria-disabled="true">Q2 2026</a>
+                            <a class="btn btn-ghost download-btn1" aria-disabled="true">Q2 2026</a>
+                        </div>
+                    </div>
+
+                    <!-- Wymagania systemowe -->
+                    <div class="requirements-container">
+                        <div class="table-wrap">
+                            <table class="requirements-table">
+                                <tr>
+                                    <th scope="col">Minimalne Wymagania</th>
+                                    <th scope="col">Zalecane Wymagania</th>
+                                </tr>
+                                <tr>
+                                    <td>Procesor: Intel Core i3 9100</td>
+                                    <td>Procesor: Intel Core i5 4490</td>
+                                </tr>
+                                <tr>
+                                    <td>Pamięć RAM: 2GB</td>
+                                    <td>Pamięć RAM: 4GB</td>
+                                </tr>
+                                <tr>
+                                    <td>Karta Graficzna: NVIDIA GeForce GTX 970</td>
+                                    <td>Karta Graficzna: NVIDIA GeForce GTX 1050</td>
+                                </tr>
+                                <tr>
+                                    <td>Dysk: 10GB wolnego miejsca</td>
+                                    <td>Dysk: 10GB wolnego miejsca</td>
+                                </tr>
+                                <tr>
+                                    <td>System: Windows 7/8/10 64-bit</td>
+                                    <td>System: Windows 11 64-bit</td>
+                                </tr>
+                            </table>
+                        </div>
+                        <img class="specs-image" src="sources/specs.webp" alt="Grafika do wymagań systemowych" width="650" height="800" loading="lazy" decoding="async">
+                    </div>
                 </div>
-                <div class="thumbnails">
-                    <img src="sources/gallery/img1.webp" alt="Thumbnail 1" onclick="changeImage('sources/gallery/img1.webp')">
-                    <img src="sources/gallery/img2.webp" alt="Thumbnail 2" onclick="changeImage('sources/gallery/img2.webp')">
-                    <img src="sources/gallery/img3.webp" alt="Thumbnail 3" onclick="changeImage('sources/gallery/img3.webp')">
-                    <img src="sources/gallery/img4.webp" alt="Thumbnail 4" onclick="changeImage('sources/gallery/img4.webp')">
-                    <img src="sources/gallery/img5.webp" alt="Thumbnail 5" onclick="changeImage('sources/gallery/img5.webp')">
+
+                <!-- Prawa kolumna -->
+                <div class="right-section">
+                    <img id="suiseiImage" src="sources/suisei0.webp" alt="Suisei" width="848" height="1922">
                 </div>
             </div>
 
-            <!-- Text Box Below the Gallery -->
-            <div class="text-box">
-                <h2>Kacperniszon Love Story: Summer Trouble</h2>
-                <p>Wciel się ponownie w postać Kacpra w kolejnej odsłonie jego szalonych przygód u boku Suisei!</p>
+        </div>
+    </main>
 
-                <p>Kacperniszon wyrusza na wymarzone wakacje do Japonii razem ze swoją dziewczyną – Suisei.</p>
-
-                <p>Tym razem nasi bohaterowie planują wycieczkę do słonecznego Atami, gdzie natkną się na starych znajomych Suisei – Arturę i Gilgamusza. Jakby tego było mało, na ich drodze stanie cała masa innych, niespodziewanych postaci. Cóż za niesamowite wakacje! Wszystko musi pójść zgodnie z planem... prawda?</p>
-
-                <p>Kacperniszon Love Story: Summer Trouble ponownie oferuje potężną dawkę humoru, niespodziewanych zwrotów akcji i horrendalne ilości mleka Mlekovity. Czy niezapomniane wakacje Kacpra i Suisei będą pięknym wspomnieniem, czy może ich najgorszym koszmarem? Przekonaj się sam!</p>
-
-                <h2>Co zawiera?</h2>
-                <p>• Niewiarygodnej jakości grafikę FHD.</p>
-                <p>• Ponad 40 CGI.</p>
-                <p>• Ponad 10 zakończeń.</p>
-                <p>• Rozgrywkę na prawie 10 godzin.</p>
-                <p>• Wiele nowych postaci.</p>
-                
-                <!-- Download Button -->
-                <a href="" class="download-btn">Q2 2026</a>
-                <a href="" class="download-btn1">Q2 2026</a>
+    <footer id="footer" class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <a class="footer-brand" href="../index.html" aria-label="Isek015 Games – strona główna"><img src="../content/images/logo.webp" alt="Isek015 Games" width="280" height="137" loading="lazy" decoding="async"></a>
+                <ul class="footer-links">
+                    <li><a href="../index.html#start">Strona główna</a></li>
+                    <li><a href="../index.html#gry">Nasze gry</a></li>
+                    <li><a href="../index.html#studio">O studiu</a></li>
+                    <li><a href="../index.html#tworca">Twórca</a></li>
+                    <li><a href="../index.html#kontakt">Kontakt</a></li>
+                </ul>
             </div>
-
-            <!-- System Requirements Section -->
-            <div class="requirements-container">
-                <!-- System Requirements Table -->
-                <table class="requirements-table">
-                    <tr>
-                        <th>Minimalne Wymagania</th>
-                        <th>Zalecane Wymagania</th>
-                    </tr>
-                    <tr>
-                        <td>Procesor: Intel Core i3 9100</td>
-                        <td>Procesor: Intel Core i5 4490</td>
-                    </tr>
-                    <tr>
-                        <td>Pamięć RAM: 2GB</td>
-                        <td>Pamięć RAM: 4GB</td>
-                    </tr>
-                    <tr>
-                        <td>Karta Graficzna: NVIDIA GeForce GTX 970</td>
-                        <td>Karta Graficzna: NVIDIA GeForce GTX 1050</td>
-                    </tr>
-                    <tr>
-                        <td>Dysk: 10GB wolnego miejsca</td>
-                        <td>Dysk: 10GB wolnego miejsca</td>
-                    </tr>
-                    <tr>
-                        <td>System: Windows 7/8/10 64-bit</td>
-                        <td>System: Windows 11 64-bit</td>
-                    </tr>
-                </table>
-                <!-- Specs Image -->
-                <img class="specs-image" src="sources/specs.webp" alt="Specifications Image">
+            <div class="footer-legal">
+                <p class="copyright">&copy; 2026 Isek015 Games. Wszelkie prawa zastrzeżone.</p>
             </div>
         </div>
-
-        <!-- Right Section: Suisei Image -->
-        <div class="right-section">
-            <img id="suiseiImage" src="sources/suisei0.webp" alt="Suisei Image on the Right">
-        </div>
-    </div>
-    <div>
-        <footer id="footer">
-            <p class="back"><a href="../index.html"><img src="sources/back.webp" alt="Powrót do strony głównej"></a></p>
-            <p class="copyright">&copy; 2026 Isek015 Games. Wszelkie prawa zastrzeżone.</p>
-        </footer>
-    </div>
+    </footer>
 </body>
 </html>
